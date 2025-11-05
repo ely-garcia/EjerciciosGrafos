@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\bin\Debug\net9.0\ListaAd.exe
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\bin\Debug\net9.0\ListaAd.deps.json
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\bin\Debug\net9.0\ListaAd.runtimeconfig.json
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\bin\Debug\net9.0\ListaAd.dll
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\bin\Debug\net9.0\ListaAd.pdb
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\ListaAd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\ListaAd.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\ListaAd.AssemblyInfo.cs
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\ListaAd.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\ListaAd.dll
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\refint\ListaAd.dll
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\ListaAd.pdb
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\ListaAd.genruntimeconfig.cache
+C:\Users\HP\Desktop\EjerciciosDeGrafos\ListaAd\obj\Debug\net9.0\ref\ListaAd.dll

@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\bin\Debug\net9.0\MatrizAd.exe
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\bin\Debug\net9.0\MatrizAd.deps.json
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\bin\Debug\net9.0\MatrizAd.runtimeconfig.json
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\bin\Debug\net9.0\MatrizAd.dll
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\bin\Debug\net9.0\MatrizAd.pdb
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\MatrizAd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\MatrizAd.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\MatrizAd.AssemblyInfo.cs
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\MatrizAd.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\MatrizAd.dll
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\refint\MatrizAd.dll
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\MatrizAd.pdb
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\MatrizAd.genruntimeconfig.cache
+C:\Users\HP\Desktop\EjerciciosDeGrafos\MatrizAd\obj\Debug\net9.0\ref\MatrizAd.dll
